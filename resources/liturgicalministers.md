@@ -11,15 +11,15 @@ _prepared by Fr. Jordan C. Fetcko_
 ### Genuflection and Bowing
 > The gestures and bodily posture of both the Priest, the Deacon, and the ministers, and also of the people, must be conducive to making the entire celebration resplendent with beauty and noble simplicity, to making clear the true and full meaning of its different parts, and to fostering the participation of all. Attention must therefore be paid to what is determined by this General Instruction and by the traditional practice of the Roman Rite and to what serves the common spiritual good of the People of God, rather than private inclination or arbitrary choice.
 > 
-> A common bodily posture, to be observed by all those taking part, is a sign of the unity of the members of the Christian community gathered together for the Sacred Liturgy, for it expresses the intentions and spiritual attitude of the participants and also fosters them. (_General Instruction of the Roman Missal_ \[_GIRM_], no. 42)
-- Outside of Mass: genuflect (“by bending the right knee to the ground” \[_GIRM,_ no. 274]) to the tabernacle after entering and before leaving a sacred space where the Blessed Sacrament is reserved; genuflect to the tabernacle before entering (and after leaving) the sanctuary and when passing directly in front of the tabernacle itself
+> A common bodily posture, to be observed by all those taking part, is a sign of the unity of the members of the Christian community gathered together for the Sacred Liturgy, for it expresses the intentions and spiritual attitude of the participants and also fosters them. (_General Instruction of the Roman Missal_ \[_GIRM_], [no. 42](https://canonlaw.ninja/?nums=42&v=girm))
+- Outside of Mass: genuflect (“by bending the right knee to the ground” \[_GIRM,_ [no. 274](https://canonlaw.ninja/?nums=274&v=girm)]) to the tabernacle after entering and before leaving a sacred space where the Blessed Sacrament is reserved; genuflect to the tabernacle before entering (and after leaving) the sanctuary and when passing directly in front of the tabernacle itself
 - During Mass: make a profound bow (a bow at the waist) toward the altar before entering and after leaving the sanctuary and whenever passing directly in front of the altar itself
-- A bow of the head is made at the names of the three Persons of the Trinity named together, the Names of Jesus and of Mary, and the name of any Saint(s) celebrated on that day (no. 275); a bow of the head is also customary before receiving Communion in the United States (no. 160)
+- A bow of the head is made at the names of the three Persons of the Trinity named together, the Names of Jesus and of Mary, and the name of any Saint(s) celebrated on that day ([no. 275](https://canonlaw.ninja/?nums=275&v=girm)); a bow of the head is also customary before receiving Communion in the United States ([no. 160](https://canonlaw.ninja/?nums=160&v=girm))
 
 ### Prayerful Silence
 - The nave and sanctuary of a church building are primarily places of prayer, and this reality is acknowledged and respected by keeping an attitude of prayerful silence while in these spaces
 - Certainly, speech is not absolutely forbidden there, but what you say in sacred spaces should be important, brief, and spoken quietly and at an appropriate moment
-- The Roman Missal calls it “praiseworthy” to extend this practice to the sacristy as well (cf. _GIRM,_ no. 45)
+- The Roman Missal calls it “praiseworthy” to extend this practice to the sacristy as well (cf. _GIRM,_ [no. 45](https://canonlaw.ninja/?nums=45&v=girm))
 
 ## Specific Guidance
 
@@ -36,7 +36,7 @@ _prepared by Fr. Jordan C. Fetcko_
 ### Music Ministers
 - The task of cantors/choir members is to lead and support the singing at Mass, not to perform; any appearance of the latter is to be avoided
 - When chanting the Responsorial Psalm, there is no need to raise one or both arms to signal the assembly to join in singing the antiphon; the musical setting already communicates this
-- If you are standing during the Eucharistic Prayer due to the demands of your ministry, make a profound bow toward the altar as the priest celebrant genuflects after the elevation of (what is now) the Body of Christ and the chalice containing the Blood of Christ (cf. _GIRM,_ no. 43)
+- If you are standing during the Eucharistic Prayer due to the demands of your ministry, make a profound bow toward the altar as the priest celebrant genuflects after the elevation of (what is now) the Body of Christ and the chalice containing the Blood of Christ (cf. _GIRM,_ [no. 43](https://canonlaw.ninja/?nums=43&v=girm))
 
 ### Extraordinary Ministers of Holy Communion
 - There is one non-negotiable for EMHCs: to have a Catholic faith in the Real Presence of Jesus Christ in the Eucharist; no one lacking this faith is fit to serve as EMHC, and everything you do as an EMHC flows from this belief
