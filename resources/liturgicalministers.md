@@ -24,12 +24,13 @@ _prepared by Fr. Jordan C. Fetcko_
 ## Specific Guidance
 
 ### Lectors
+> The Sacred Scriptures, above all in their liturgical proclamation, are the source of life and strength. As the Apostle Paul attests, the Gospel is the saving power of God for everyone who believes (cf. _Rom_ 1:16). Love of the Scriptures is therefore a force reinvigorating and renewing the entire people of God. All the faithful without exception must therefore always be ready to listen gladly to God’s word. When this word is proclaimed in the Church and put into living practice, it enlightens the faithful through the working of the Holy Spirit and draws them into the entire mystery of the Lord as a reality to be lived. (_Lectionary for Mass,_ Introduction, no. 47)
 - Your role as lectors is, first and foremost, to have a living love of the Word of God, Who is Jesus Christ; “ignorance of Scripture is ignorance of Christ” (St. Jerome), and to know Scripture is to know Christ
-- **Never** proclaim a reading at Mass that you have not first at least read over; ideally, you should read over, pray with, and practice aloud the reading(s) assigned to you
+- **Never** proclaim a reading at Mass that you have not first at least read over; ideally, if you are scheduled as lector for a particular Mass, you should read over, pray with, and practice aloud the reading(s) assigned to you
 - The microphone is meant to assist you rather than be used as a “crutch” that compensates for quiet or unclear speech; practice a loud and clear public speaking voice which is powerful without sounding like shouting
 - Read the opening (“A reading from…”), the closing (“The Word of the Lord”), and everything in between as it is written in the Lectionary; on-the-fly modifications are not tolerated
 - If there is no music minister at Mass, read the Responsorial Psalm after the First Reading: first say the antiphon, without introduction, and allow the assembly to repeat it after you; there is no need to raise one or both arms to signal the appropriate moment for the response
-- Pronunciation guides for names found in the Lectionary can be consulted in the sacristy
+- A pronunciation guide for names found in the Lectionary can be consulted in the sacristy
 - After you have finished the Second Reading, note whether the Book of the Gospels is on the altar or not: if it is, then close the Lectionary and place it on the shelf, otherwise leave it open and in place for the Gospel Reading
 
 ### Music Ministers
