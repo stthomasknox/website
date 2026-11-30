@@ -1,13 +1,30 @@
-# Index
+# Bulletin Letters
+## Current Month: December 2026 – Advent and Christmas
+### December 6 – The History of Advent
+I’ve never been a huge history buff, especially as concerns names and dates, but in recent years my affection for history as a didactic tool—that is, using the past to learn about the present—has grown. Therefore, I’d like to give a brief summary of the origins and evolution of the Season of Advent as a way to help reflect on the purpose of this time of year…and also to help explain some of its odd character.
+
+Along those lines—is Advent a penitential season or not? The answer is both yes and no. Although the precise origins of Advent are unclear, perhaps the earliest known evidence of any sort of dedicated religious observance leading up to Christmas (the history of which I’ll cover in my December 27 letter) is an 8th-century claim that by the late 5th century a forty-day period of fasting before Christmas had been established in modern-day France ([*History of the Franks,* Book X, 31](https://archive.org/details/historyoffranks0002greg/page/472/)). Since the Churches of the East to this day observe a forty-day fast leading up to their celebration of the Nativity as well, it’s likely that the original character of this season was indeed one of penance. However, by the 8th century a similar preparatory season, called *Adventus* (Latin for “coming”), [had developed](https://www.archny.org/posts/history-and-liturgies-of-the-advent-season) in Rome—one with a decidedly joyful and hopeful tone. As liturgical practice became more unified throughout the Middle Ages, the French and Roman traditions merged, resulting in a time of year which has some Lent-like elements (e.g. violet vestments, no *Gloria* on Sundays, encouragement to go to confession) but unique ones as well: the Alleluia is retained, the *Te Deum* is still said in the Office for Sundays, and prayers and antiphons at Mass evoke a trust in God’s promise and anticipation of the upcoming celebrations.
+
+Later on, German Christians in particular fostered the popularization of some now-familiar traditions, such as a devotional focus on the Blessed Virgin Mary (who today has multiple feasts during Advent) and the Advent wreath, which German Lutherans started in the 16th century (although its modern form didn’t take shape until the 1800s). *The Messiah,* a famous composition of German–British composer George Frideric Handel, is also associated with this time of year. We’ll dive into Advent music in more detail in my next letter, and in the December 20 bulletin I’ll outline the “O” antiphons, which are believed to originate in 6th-century Italy.
+
+Lastly, a brief note on the well-known threefold character of Advent. Indeed, the season’s focus on Christ’s past coming in the flesh, His present coming in our hearts, and His future coming in glory as Savior and Judge is as old as Advent itself, though it was Pope St. Gregory the Great (6th c.) who most famously elaborated on this theme. (This pope is also credited with shortening Advent from a forty-day fast to encompassing only the four weeks before Christmas.) All of this has resulted in a period of the liturgical year which is a sort of “melting pot”—a mix of various traditions which nonetheless have always focused on preparing for the celebration of Christ’s coming.
+
+**Fr. Jordan**
+
+## Coming soon!
+### December 13 – Advent Music
+### December 20 – The “O” Antiphons
+### December 27 – The History of Christmas
+
+# Past Months
 - [July 2026 – Introduction](#july-2026--introduction)
 - [August 2026 – The Order of Preachers](#august-2026--the-order-of-preachers)
 - [September 2026 – Four Marks of a Vibrant Parish](#september-2026--four-marks-of-a-vibrant-parish)
 - [October 2026 – The Sanctification of Time](#october-2026--the-sanctification-of-time)
 - [November 2026 – The Theology of Death](#november-2026--the-theology-of-death)
-- [December 2026 – Advent and Christmas](#december-2026--advent-and-christmas) _Coming up!_
 
-# July 2026 – Introduction
-## July 12 – An Unexpected Introduction
+## July 2026 – Introduction
+### July 12 – An Unexpected Introduction
 I wasn’t expecting to write a letter for the bulletin this weekend, but it turns out I did need to put this Sunday’s bulletin together after all! For now, therefore, let me just give a short biography to begin to introduce myself.
 
 My name is Fr. Jordan Fetcko, but you can call me Father Jordan; my last name is hard to pronounce (and it was probably originally spelled Fetčko). That surname is Slovak, while my mother’s side of the family are mostly German. I was born and raised in Crown Point, the oldest of three. My home parish was St. Mary’s in Crown Point, and I went to the parochial school there and was an active altar server. I began to seriously discern God’s call to the priesthood in my senior year of high school and ultimately ended up entering seminary for my freshman year of college. After four years at Immaculate Heart of Mary Seminary (Winona, MN) and four more at Mundelein Seminary (Mundelein, IL), I was ordained a priest on June 6, 2015. By that point I had three more siblings: girls my parents had adopted from China, making me now the oldest of six!
@@ -16,7 +33,7 @@ My assignments until now have been as an associate pastor: first at St. Casimir 
 
 **Fr. Jordan**
 
-## July 19 – Introduction, Part 2: My “Vocation Story”
+### July 19 – Introduction, Part 2: My “Vocation Story”
 A common question every priest hears goes along the lines of, “How did you know God was calling you to be a priest?” In seminary (“priest school”) we typically referred to the response to this question as our “vocation story”—so here’s mine.
 
 Although I grew up in a practicing Catholic family, I never gave the priesthood much thought as a real possibility for me as a child (although I did “play Mass” once or twice!). I did serve as an altar server at my local parish, which gave me a fascinating “behind-the-scenes” look at the Mass and opportunities to see and speak with priests outside of the liturgy; I realize now that already God was planting the seeds of my vocation at that time. In my senior year of high school God finally got through to me, and I began seriously discerning a potential calling to the priesthood.
@@ -27,7 +44,7 @@ Although many seminarians discern that they are *not* called to the priesthood, 
 
 **Fr. Jordan**
 
-## July 26 – My Experience of Priestly Life & Ministry
+### July 26 – My Experience of Priestly Life & Ministry
 Although I may break from this pattern from time to time, I’m planning on devoting the bulletin articles of each month to a particular overarching theme, so this week I’ll wrap up my “personal introduction” theme by summarizing what the past eleven years of priesthood have been like for me.
 
 On one level, being a priest isn’t easy! I’ve encountered broken people of all types, both in and outside of the confessional. In these and in many other situations, I’ve felt powerless to do much (or anything) to help bring healing and peace. As a priest, words and gestures that are welcomed by some are criticized by others. Living alone (as so many parish priests do nowadays) can lead to isolation and depression. When a priest picks up the phone or gets an email, only God knows what he’s about to deal with!
@@ -38,8 +55,8 @@ All in all, my sense that God has truly called me to serve Him as a priest has o
 
 **Fr. Jordan**
 
-# August 2026 – The Order of Preachers
-## August 2 – St. Dominic & His Order
+## August 2026 – The Order of Preachers
+### August 2 – St. Dominic & His Order
 Since August 8 is the feast of St. Dominic, founder of the Order of Preachers (Dominicans)—the same Order of which St. Thomas Aquinas was a member—and since I, too, am affiliated with the Dominicans as a member of the Priestly Fraternities of St. Dominic, I plan to dedicate August’s articles to all things Dominican.
 
 So first: Who is St. Dominic? Born in Caleruega (in modern-day Spain) in 1170, Dominic was raised and educated as a member of a fairly wealthy family, but his willingness to abandon worldly possessions was made clear when he sold his books (rare and valuable items in that era) to feed the hungry during time of famine. He was ordained a priest as a young man and became a *canon* (a type of priest who lives in community at a cathedral), giving young Dominic a sense of the value (and challenges!) of brothers living in common.
@@ -50,7 +67,7 @@ This initially small band of like-minded men quickly grew, and in 1216 Dominic r
 
 **Fr. Jordan**
 
-## August 9 – The Life & Charism of the Order of Preachers
+### August 9 – The Life & Charism of the Order of Preachers
 Last week I went over the life and holiness of St. Dominic, founder of the Order of Preachers—a religious order that claims St. Thomas Aquinas as its most celebrated member. Today I’d like to begin to summarize the life of the Dominican Order: not just what they *do* but who they *are* in relationship to God and the Church’s mission.
 
 Every religious order claims one or more *charisms,* particular gifts of grace that animate their life and ministry. The Dominican charism is often summarized simply as “preaching and the salvation of souls,” elaborated upon by naming the “four pillars” of Dominican life: prayer, community, study, and preaching. Ultimately, the goal of those in the Order of Preachers is to imitate the poor preacher *par excellence,* Jesus Christ, and to participate in His saving work, and the charism of the Order assists them uniquely in attaining that end. Through their **prayer** and contemplation, including communal praying of the Liturgy of the Hours, they come to know God more fully; their life in **community,** including a lifestyle of poverty in which all things are held in common, strengthens them in selflessness and charity; their **study,** which they practice as another form of prayer, they encounter the Truth, Who is Jesus Christ; and, of course, their **preaching** in word and deed hands on the Gospel to others.
@@ -59,16 +76,16 @@ In two weeks I’ll have more to say on Dominican life, but next week I need to 
 
 **Fr. Jordan**
 
-## August 16 – The Dominican “First,” “Second,” and “Third Orders”
+### August 16 – The Dominican “First,” “Second,” and “Third Orders”
 If you look at the statue of St. Thomas Aquinas in our church (on the west side, next to the votive candles) you see him wearing the habit of the Dominican friars: a white tunic, scapular, and capuce beneath a black cappa. St. Thomas and other *friars*—a friar is a priest who is a member of a religious order that professes poverty—are members of the so-called “first order” of the Order of Preachers. (The traditional division of religious orders into “first,” “second,” and “third order” is mostly confusing and outdated nowadays, but the terms haven’t died out quite yet.) Dominican friars wear the white habit, live in community, and are engaged in many types of apostolic ministry, including teaching, itinerant preaching, leading retreats, and even pastoring parishes. It’s not uncommon for friars to earn multiple advanced degrees in philosophy, theology, and related fields.
 
-However, even though the friars are traditionally called the “first order,” they were not the first form of Dominican life instituted by St. Dominic: he initially founded a community for women, tasking them with supporting the men’s preaching efforts through prayer. This older order, the so-called “second order,” encompasses the cloistered Dominican nuns. You’ve probably never seen one before, since *cloistered* nuns live their entire lives confined to a specific monastery, commited to prayer and growth in holiness.
+However, even though the friars are traditionally called the “first order,” they were not the first form of Dominican life instituted by St. Dominic: he initially founded a community for women, tasking them with supporting the men’s preaching efforts through prayer. This older order, the so-called “second order,” encompasses the cloistered Dominican nuns. You’ve probably never seen one before, since *cloistered* nuns live their entire lives confined to a specific monastery, committed to prayer and growth in holiness.
 
 Then there’s the “third order,” the most varied. If you’ve ever seen a woman in a white habit with a black veil, she was most likely a Dominican sister, who live together in community but who are also engaged in apostolic work “in the world”—typically teaching. (One of the most well-known of these communities in the United States is the one in Nashville.) The third order also includes the lay Dominicans, who live typical lives out in the world but who have been called to live the spirituality and charism of the Dominican Order in a particular way. The same holds true for the priests who join the Priestly Fraternities of St. Dominic, including myself: remaining a priest of the Diocese of Gary, I made profession as a Dominican “tertiary” in 2018. Last, but not least, the Dominican Family includes those who participate in particular apostolic ministries of the Order of Preachers: the Holy Name Society and the Rosary Confraternity, a.k.a. the Altar and Rosary Society, of which we have a chapter!
 
 **Fr. Jordan**
 
-## August 23 – The Mottos of the Order of Preachers
+### August 23 – The Mottos of the Order of Preachers
 *Since August 8 was the feast of St. Dominic, founder of the religious order St. Thomas Aquinas is a member of, my letters this month have focused on the Order of Preachers.*
 
 The religious order St. Dominic founded claims three “mottos,” all of which are Latin words or phrases that succinctly describe their identitiy and mission. Let’s look over them and see what they tell us about the members of the Dominican Family.
@@ -86,7 +103,7 @@ Next week we’ll conclude by talking about St. Thomas Aquinas in particular and
 
 **Fr. Jordan**
 
-## August 30 – St. Thomas Aquinas & the Order of Preachers
+### August 30 – St. Thomas Aquinas & the Order of Preachers
 St. Thomas Aquinas (c. 1225–1274) was born near Aquino in modern-day Italy (“Aquinas” is just a Latin version of *d’Aquino,* “from Aquino”), the son of Italian nobility and the youngest of nine. His education in Naples included exposure to the thought of figures who ultimately influenced his own: Aristotle (an ancient Greek), Averroes (an Andalusian Muslim), and Maimonides (a Jewish rabbi), and it was there that he was introduced to the Dominican Order, which he resolved to join. This, however, displeased his family, who went to great lengths to try and dissuade him—including holding him prisoner for a year. Eventually his mother relented and arranged his escape, and so Thomas went to Rome to meet the Master of the Order.
 
 Sent to study in Paris, Thomas initially gained a reputation as shy or even slow, earning him the moniker “dumb ox”; however, the head of the university’s theology faculty, St. Albert the Great, remarked, “You call him the ‘dumb ox,’ but in his teaching he will one day produce such a bellowing that it will be heard throughout the world.” Indeed, both as a student and, soon after, as a teacher Thomas was a diligent and humble learner, and his written works of philosophical and theological thought began to multiply in number. These included commentaries on philosophical treatises and on Scripture, summaries and defenses of Catholic doctrine, and original essays on elements of philosophy. His most famous work is the *Summa theologiæ,* a detailed explanation of the Catholic faith in an extensive question-and-answer format.
@@ -97,10 +114,10 @@ This summary of his life and thought barely scratches the surface: his writings 
 
 **Fr. Jordan**
 
-# September 2026 – Four Marks of a Vibrant Parish
+## September 2026 – Four Marks of a Vibrant Parish
 *The theme for September’s letters is the “Four Marks of a Vibrant Parish,” as outlined by our bishop in light of the Diocese of Gary’s pastoral planning process. I spent a recent Sunday doing a “mini retreat,” praying with and reflecting on these four marks and how they apply to our parish, and I wish to share the fruits of that reflection with you.*
 
-## September 6 – Strong Missionary Impulse
+### September 6 – Strong Missionary Impulse
 “By their fruits you will know them” (*Mt* 7:16a). By these words we are reminded that a vibrant parish will bear good fruit, while a parish that is not vibrant will not. Of course, every parish in the world will fall somewhere in the middle, with areas that are flourishing and areas that need tending to. Today, I’d like to discuss the first “mark” of a vibrant parish: a strong missionary impulse, and what that looks like—and could look like—at St. Thomas Aquinas.
 
 The Diocese of Gary’s vision statement is simply, “Be disciples. Be missionaries.” Applying this term *missionary* to the entire diocese is critical, because every Christian is called to be one! A missionary is not just someone who travels to distant lands to introduce foreign peoples to the Gospel; rather, he or she is someone who lets their faith imbue their life with joy and a desire to share that joy with others. If I see an amazing new film in the theater—a very rare occurrence these days, to be sure—I feel a certain impulse to tell others about it and to encourage them to go see it for themselves. Shouldn’t we feel similarly when it comes to our encounters with the very Savior of the world and His message of love? The Diocese uses an apt image for a vibrant parish: “a lighthouse—stable, joyful, and outward-facing.” A Christian community that only cares for its own is one that isn’t truly Christian, because it fails to be “the light of the world,” as Jesus described His disciples (cf. *Mt* 5:14–16).
@@ -109,7 +126,7 @@ Therefore, as our diocesan vision plan notes, the fruits of a parish with a stro
 
 **Fr. Jordan**
 
-## September 13 – Widespread Spiritual Maturity
+### September 13 – Widespread Spiritual Maturity
 “By their fruits you will know them” (*Mt* 7:16a). Just like with individual Christians, the more spiritually lively a parish is, the more apparent and positive its effects will be. The second “mark” of a vibrant parish is a widespread spiritual maturity, and I hope you’ll take a moment to consider my thoughts on this and how it applies to the present and the future of St. Thomas Aquinas.
 
 Just as children are expected to grow into adults and thereby to increase in physiological, intellectual, emotional, moral, and other areas of maturity, so are we meant to undergo spiritual development throughout our lives. This absolutely includes, but does not end with, receiving the Sacraments of Initiation at the appropriate times—Baptism for infants as soon as reasonably possible, and First Communion and Confirmation during primary school years. Growing in spiritual maturity also means fostering a deepening relationship with Jesus Christ through Sunday Mass attendance, prayer, reading Scripture, and encountering His mercy in confession. Faith formation, far from ending in the eighth grade, should continue intentionally throughout one’s life, and it should be more than just academic or theoretical.
@@ -120,7 +137,7 @@ I continue to welcome any feedback, comments, questions, suggestions, and ideas 
 
 **Fr. Jordan**
 
-## September 20 – Transformative Sunday Worship
+### September 20 – Transformative Sunday Worship
 “By their fruits you will know them” (*Mt* 7:16a). So far we’ve covered two of the four fruits, or “marks,” of a vibrant parish: a strong missionary impulse and a widespread spiritual maturity. The third of these marks is “transformative Sunday worship”; why is this important, what does this look like in general, and how might this be realized more fully at St. Thomas Aquinas?
 
 As I went to great lengths to illustrate in my first class for *Fides,* our Lord Jesus Christ has handed on to us so much more than just a divine message, a list of truths, or a way of moral living. As important as these things are, they would be unknowable and unable to be lived if not for something else Jesus left us: the Sacraments, powerful sources of grace and means of salvation which have been safeguarded by the Apostles and their successors, the bishops, for the past two millennia. Baptism, of course, is primary, and it is the “gateway” to the other Sacraments; among those other Sacraments, the Eucharist is absolutely the most essential. As Pope Benedict XVI plainly stated, “Without the Eucharist the Church quite simply would not exist” (*Angelus,* 26 Jun 2011): there would be no gathering of the Body of Christ to enter into the mysteries of our redemption, no clear means of unity among Christ’s followers, no reliable source of grace to strengthen His disciples as they strive to live the Christian life. Now, to be certain, the Real Presence of our Lord in the Eucharist can be found even in the most “lazy” or irreverent Masses, but it is equally certain that every liturgy celebrated with respect for God and the sacred will accomplish the mission of the Eucharist more fully.
@@ -131,7 +148,7 @@ I hope my letters this month are inspiring you to ponder these same matters with
 
 **Fr. Jordan**
 
-## September 27 – Well-developed Shared Leadership
+### September 27 – Well-developed Shared Leadership
 “By their fruits you will know them” (*Mt* 7:16a). If you judge St. Thomas Aquinas Parish by its fruits, would you consider this to be a vibrant parish? As we’ve seen throughout this month’s series, there are definitely many fruits here which should prompt an enthusiastic “Yes!” in response, but there are also areas where we have the opportunity to do a lot more tending to the plant, so to speak. Let’s wrap up by turning to the fourth “mark” of a vibrant parish, well-developed shared leadership.
 
 A parish community should never be a priest’s “kingdom” or fiefdom. On the one hand, throughout the ages God has made it abundantly clear that leaders are called to shepherd and to serve with humility; simultaneously, a priest should never be expected to accomplish everything by himself! Although the headship of a pastor (or administrator) should be respected, the parish itself, in all senses of the term, is not his property but rather the shared patrimony of all its members. To put it bluntly, without your stewardship this parish would not exist or endure; some Catholics in our diocese have already had to confront the reality that a priest alone can’t keep the lights on if the parish can’t even afford to pay the electricity bill. This, of course, is far more than a question of money; any efforts that aim to advance the mission of the Gospel need faithful people to help carry them out. Indeed, “The harvest is abundant but the laborers are few” (*Mt* 9:37)!
@@ -142,10 +159,10 @@ As before, I welcome any feedback; part of well-developed shared leadership is t
 
 **Fr. Jordan**
 
-# October 2026 – The Sanctification of Time
+## October 2026 – The Sanctification of Time
 *Time is a precious gift from God. Time not only gives us the opportunity to repent and to grow in knowledge and love of God—it also gives us a foretaste of eternity: the cycles of the hours, days, months, and seasons repeat and unfold without end, inviting us ever more deeply into their beauty. In this month’s letters I’d like to explain the Catholic traditions which can help us truly sanctify each moment of this our pilgrimage here on Earth.*
 
-## October 4 – The Hours of the Day
+### October 4 – The Hours of the Day
 “Seven times a day I praise you for your just decrees” (Ps 119 \[118]:164). From the “morning offering” to the classic “Now I lay me down to sleep,” many traditional prayers have been used throughout the centuries to help Catholics live every moment of the day in the presence of God. No such prayer, however, is as ancient or as emblematic of the prayer of the Church than the Liturgy of the Hours, also called the Divine Office. With its origins in the aforementioned Jewish practice of praising God “seven times a day” with psalms and Scripture readings, the Liturgy of the Hours has always been placed alongside the Eucharist in terms of importance in the life of the Church.
 
 The history of the Divine Office would fill this bulletin, but for the sake of getting right to the point, here’s how the seven “Hours” of the Liturgy of the Hours serve to sanctify the day and night:
@@ -159,7 +176,7 @@ Although the Second Vatican Council recommended the praying of at least part of 
 
 **Fr. Jordan**
 
-## October 11 – The Days of the Week
+### October 11 – The Days of the Week
 “Teach us to number our days, that we may gain wisdom of heart” (Ps 90 \[89]:12). As someone who has been fascinated by space, space travel, astronomy, and astrophysics since childhood, I’ve always loved the ancient association between the days of the week and the classical celestial bodies (Sunday = Sun, Monday = Moon, Tuesday = Mars, etc.); but did you know that Catholics do something similar?
 - **Sunday** – the Holy Trinity (and, of course, the Resurrection)
 - **Monday** – the Holy Angels
@@ -175,7 +192,7 @@ Catholics might choose to sanctify each day of the week by recalling these tradi
 
 **Fr. Jordan**
 
-## October 18 – The Months of the Year
+### October 18 – The Months of the Year
 “The moon that marks the chan­ging times, gov­ern­ing the sea­sons, their last­ing sign, by which we know the feast days and fixed dates, this light-giver which wanes in its course: as its name says, each month it re­news it­self; how won­drous in this change!” (*Sir* 43:6–8). Like in Hebrew, our English word month comes from moon—although our modern months no longer follow the phases of the Moon. As with the days of the week, Catholics over the centuries have come to associate each month with a certain devotion, often drawn from a significant feast occurring in that month:
 - **January** – the Holy Name of Jesus
 - **February** – the Holy Family
@@ -198,7 +215,7 @@ In the weeks, months, and years to come I hope to provide all sorts of resources
 
 **Fr. Jordan**
 
-## October 25 – Seasons and Holy-days
+### October 25 – Seasons and Holy-days
 “\[God] causes the changes of the times and seasons” (*Dn* 2:21). As the days get shorter, the nights lengthen, the air becomes chilly, and crops are harvested, human beings have customarily begun to think more about death. For 95 percent of the history of human civilization, our lives have revolved around agriculture: planting seeds in the spring, harvesting in the fall, and taking shelter from the deadly cold in the winter. Each autumn humans worked and prayed so that the harvest would be bountiful and they’d have enough food stored up to get them through the cold months. Would there be enough? Would everyone survive? These were very real questions every year.
 
 This is why the cycle of the year is intimately connected with the mysteries of the life, Death, and Resurrection of Christ—God Who became man, entering into a world so full of death and darkness, “who destroyed death and brought life and immortality to light through the Gospel” (*2 Tm* 1:10). Keeping this connection in mind, this brief tour of the seasons of the liturgical year should make more sense:
@@ -212,9 +229,9 @@ This is why the cycle of the year is intimately connected with the mysteries of 
 
 **Fr. Jordan**
 
-# November 2026 – The Theology of Death
+## November 2026 – The Theology of Death
 
-## November 1 – Prayer for the Dead and All Souls Day
+### November 1 – Prayer for the Dead and All Souls Day
 To put it bluntly: November is a month of death. The darkness of night overwhelms our waking hours, the temperature drops, leaves turn brown and fall away, living creatures go into hibernation or migrate elsewhere. As I noted in another recent letter, for all of pre-industrial human history these colder months were literally deadly, full of unfortunate fatalities through starvation and freezing. This is why there is a close link between harvest festivals and death, between this time of year and thinking about the “beyond.” As fellow human beings we join in this reflection, but as fellow Christians we do so with faith in the resurrection, with hope in eternal life, and with love for those who have gone before us.
 
 The seventh and last of the Spiritual Works of Mercy is to “pray for the living and the dead.” St. Paul provides an example of this in one of his letters, saying of a fellow Christian, “May the Lord grant him to find mercy from the Lord on that day” (*2 Tm* 1:18)—“that day” meaning the Day of Judgment at the end of his earthly life and of all time (see the upcoming November 22 bulletin for more about that). When we pray for the dead we pray for mercy, for God’s love to purify those who have died and prepare them to enter into His presence. This state or period of purification is known as Purgatory, which I will explain in the November 15 bulletin; but for now suffice it to say that, for us who are still alive here on Earth, death does not terminate our love for the departed. Just as we willed the good of our loved ones while they yet lived, so do we continue to desire blessings and blessedness for them. This impulse to keep our deceased loved ones in our thoughts and in our prayers is not only natural—it’s supernatural.
@@ -225,7 +242,8 @@ Another common custom on All Souls Day or the following days is to prayerfully v
 
 **Fr. Jordan**
 
-## November 8 – Christian Funeral Q&A
+### November 8 – Christian Funeral Q&A
+_Note: A more comprehensive version of this letter can be found [here](/resources/funeralqa.html)._  
 **Q: What is meant by a “Christian funeral”?**  
 A: As Christians, we believe that human beings were made for eternal life, that we lost that destiny through original sin, and that the Death and Resurrection of Jesus Christ reopened the way for us. As the introduction to the *Order of Christian Funerals* states, “The Church’s liturgical and sacramental life and proclamation of the Gospel make this mystery present in the life of the faithful. Through the Sacraments of Baptism, Confirmation, and Eucharist, men and women are initiated into this mystery” (no. 2). Therefore, for those who have received the pledge of eternal life it is most fitting to mark the end of their earthly life with prayer and liturgy. Most essentially, “the Mass, the memorial of Christ’s Death and Resurrection, is the principal celebration of the Christian funeral” (no. 5), but a Christian funeral encompasses more than this. The fullest expression of prayer for the deceased comprises three “stations”: a prayer vigil, the funeral Mass, and the Rite of Committal at the cemetery. Every baptized Catholic—with a limited few serious exceptions (see *Code of Canon Law,* c. 1184)—has the right to a Christian funeral, as do catechumens who die before receiving the Sacraments of Initiation.
 
@@ -237,7 +255,7 @@ A: Yes, although the reality is more complicated than that. Cremation was practi
 
 **Fr. Jordan**
 
-## November 15 – Purgatory Explained
+### November 15 – Purgatory Explained
 > “Judas \[Maccabeus] and his companions went to gather up the bodies of the fallen and bury them with their kindred in their ancestral tombs. But under the tunic of each of the dead they found amulets sacred to the idols of Jamnia, which the law forbids the Jews to wear.… Turning to supplication, they prayed that the sinful deed might be fully blotted out.… He then took up a collection among all his soldiers, amounting to two thousand silver drachmas, which he sent to Jerusalem to provide for an expiatory sacrifice. In doing this he acted in a very excellent and noble way, inasmuch as he had the resurrection in mind; for if he were not expecting the fallen to rise again, it would have been superfluous and foolish to pray for the dead. But if he did this with a view to the splendid reward that awaits those who had gone to rest in godliness, it was a holy and pious thought. Thus he made atonement for the dead that they might be absolved from their sin.” (*2 Mc* 12:38–40ab, 42a, 43–46)
 
 Like the fallen soldiers in this passage, we are all sinners—from time to time placing something, some “idol,” above God, and many of us (most of us?) die with some level of attachment to not-God weighing down our souls. Following the testimony of Scripture (see, for example, *2 Samuel* 12:13–14) and of the human experience, Catholics believe that our sins incur two types of punishment: *eternal punishment* and *temporal punishment.* “Eternal punishment,” frankly, means Hell, that state of eternal separation from God; “temporal punishment” means the effects of sin which we experience for some set period of time. For example, if you intentionally deceive someone, in addition to potentially separating you from God (eternal punishment), the temporal punishment incurred by that sin will likely include others no longer trusting you. However, it’s very likely that we will not “pay off” all temporal punishment incurred by our sins in this life—or, put another way: it’s unlikely that we will rid ourselves of all earthly burdens before our time comes to meet God.
@@ -248,7 +266,7 @@ The Catechism reads: “All who die in God’s grace and friendship, but still i
 
 **Fr. Jordan**
 
-## November 22 – The Four Last Things and the *Dies iræ*
+### November 22 – The Four Last Things and the *Dies iræ*
 Death, Judgment, Heaven, and Hell: these are traditionally known as the “four last things,” and the modern Liturgy of the Hours invites the faithful to contemplate these things during the final week of the liturgical year with [the sequence *Dies iræ* (“Day of wrath”)](https://youtu.be/0LUSgVbAnG0), given as an optional hymn for the Office of Readings, Lauds, and Vespers during the weekdays of the Thirty-Fourth Week in Ordinary Time. Dating from the 13th century (if not earlier), the *Dies iræ* used to form part of Requiem Masses (Masses for the Dead), including All Souls Day, but it was removed from the Roman Missal after Vatican II because…to be frank, it’s a gloomy chant! You definitely know the opening melodic phrase of the *Dies iræ*—it’s been used in film soundtracks galore[^1] as a musical shorthand for danger, death, and doom—and the lyrics largely match this mood. However, if read (and prayed) with an open mind I think it can provide a lot of insight into the four last things, pulling back the curtain and making this anxiety-inducing topic less frightening to us mortals.
 
 Our judgment at the end, be it our *particular judgment* at the end of our life or the *final judgment* at the end of time, may conjure an image of a cruel, strict God who casts all those displeasing to Him into eternal fire. Indeed, referring to the day of final judgment as the “day of wrath” seems to reinforce this, as do all descriptions of the wrath of God in Scripture (e.g. *Rom* 5:9) and elsewhere. However, note that God—pure spirit and infinitely exceeding our human nature—does not, in fact, experience emotions (such as anger) and that human descriptions of God must necessarily *anthropomorphize* Him, giving Him human qualities simply so that we can attempt to understand Him. God’s “wrath,” therefore, must be read as poetic language, referring to the overwhelming power and inevitability of God’s justice. In other words, the “day of wrath” is the day on which the justice of God is fully accomplished at last. To us Christians, that should be a joyful day!
@@ -261,7 +279,7 @@ The *Dies iræ* makes it clear what the alternative is: Hell. *“Though my pray
 
 [^1]: See, for example, when Luke Skywalker discovers the cruel fate of his aunt and uncle in *Star Wars* (1977), the motif for the (initially) threatening Old Man Marley in *Home Alone* (1990), and the heart-wrenching stampede scene from *The Lion King* (1994)
 
-## November 29 – *Memento Mori:* “Remember Death”
+### November 29 – *Memento Mori:* “Remember Death”
 At the cemetery after a certain funeral Mass, I experienced something unique and memorable—thought I’ve since learned it’s not unusual among Hispanic funerals, as this one was. After the Rite of Committal had concluded the entire group of family and friends—probably around one hundred people—remained, looking on as the casket was lowered into the ground and the lid was placed on the concrete vault. Then, to my surprise, several of the male family members stepped forward, picked up shovels, and began to dump soil into the grave—not just one shovelful, as I’ve seen done symbolically, but until the ground was filled in. I’m used to interments where the family leaves before the casket is lowered; in this case, however, the deceased’s loved ones confronted the reality and finality of death in a radically tangible way.
 
 As we enter now into a new liturgical year and the Season of Advent, our awareness of our heavenly destiny shouldn’t be set aside: not only does Advent encourage us to look ahead to the Second Coming of Christ, but also the daily and weekly rhythm of our Christian life continues to encourage us to move forward toward the goal that is Christ Jesus (cf. *Phil* 3:14). Every Mass is a *memento mori*—a reminder that we will die—because the Eucharist is a foretaste of Heaven. Compline (Night Prayer), the simplest and briefest Hour of the Liturgy of the Hours, serves as a daily reminder of our future passing: the Gospel Canticle *Nunc dimittis* (“Now you dismiss your servant in peace…”) echoes the Prophet Simeon’s acceptance of death now that the Holy Spirit’s promise to him has been fulfilled, and the concluding versicle states, “May the all-powerful Lord grant us a restful night and *a peaceful death.*” (In Latin it’s *finem perfectum,* literally “a perfect end,” and I’m curious how the upcoming Second Edition will translate it.)
@@ -270,8 +288,3 @@ We live in a world which values ephemeral, earthly goods—money, pleasure, expe
 
 **Fr. Jordan**
 
-# December 2026 – Advent and Christmas
-## December 6 – The History of Advent
-## December 13 – Advent Music
-## December 20 – The “O” Antiphons
-## December 27 – The History of Christmas
