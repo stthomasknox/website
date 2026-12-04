@@ -11,8 +11,20 @@ Lastly, a brief note on the well-known threefold character of Advent. Indeed, th
 
 **Fr. Jordan**
 
-## Coming soon!
 ### December 13 – Advent Music
+Each of us can name *many* Christmas-themed songs, but how many “Advent carols” can you recall? “O Come, O Come, Emmanuel” probably comes to mind pretty quickly, but other examples are probably harder to think of. However, there is a rich history of music for the Season of Advent—music that we can so easily gloss over if we jump straight to listening to WLIT’s all-Christmas format or a holiday playlist on Spotify. I’d like to give you a tour of some examples of my favorite Advent music—and in the online version of this letter I’ll include YouTube links so you can listen to them yourself!
+
+Beginning with the obvious: [*Veni, veni, Emmanuel*](https://youtu.be/qKaS2vv5XUs) is a 19th-century chant based on the “‘O’ Antiphons” (more on them next week!), and so it is best suited for the days of Advent from December 17 through 23. [Handel’s *Messiah*](https://youtu.be/Gs60o3SZKK0)*,* mentioned in my previous letter, is a lengthy oratorio which sings of the foretelling, birth, death, resurrection, and return of the Christ, and so it is commonly performed during Advent. As also noted last week, German Christians have contributed much to modern Advent traditions, including many lovely Advent carols such as [“O Heiland, reiß die Himmel auf”](https://youtu.be/EOStjpcsEWs) (“O Savior, Rend the Heavens Wide”), “Tröstet, tröstet meine Lieben” ([“Comfort, Comfort, O My People”](https://youtu.be/GGURM_EVT8M)), and [“Es ist ein Ros’ entsprungen”](https://youtu.be/-51A5p-Dd9c) (“Lo, How a Rose E’er Blooming”), the latter of which is used as a Marian hymn during Advent and Christmas.
+
+French and Basque Advent carols, with their distinctive springy rhythm, hold a special place in my heart. [“O Come, Divine Messiah”](https://youtu.be/Xxaow53EgZY) (“Venez divin Messie”) expresses a longing for the Messiah and His saving work, [“On Jordan’s Bank the Baptist’s Cry”](https://youtu.be/bR2Tg8BT68s) fits right in with Advent Sunday Gospel readings about John the Baptist, and [“The Angel Gabriel from Heaven Came”](https://youtu.be/dQ5wmFi9sfA) (or “Gabriel’s Message”) beautifully retells the story of the Annunciation. Naturally, a many of the better-known Advent songs in the English-speaking world are, in fact, from England, such as [“Come, Thou Long-Expected Jesus”](https://youtu.be/4T3-ZRR7hvg) (Charles Wesley) and [“Lift Up Your Heads, Ye Mighty Gates”](https://youtu.be/Eq0ulsNYBgw) (Catherine Winkworth).
+
+I’d like to conclude with two of the most ancient Advent hymns which are still, in one form or another, fairly well-known to this day. [*Conditor alme siderum*](https://youtu.be/R7y6lG9tlBY) (“Creator of the Stars of Night”) is used to this day for Vespers during Advent, with text and music estimated to be from the 7th century. Even older is the 6th-century Greek chant, [*Siyisáto pa͂sa sárx vrotía,*](https://youtu.be/C23wYMnLXgw) which in the 19th century was adapted by Gerard Moultrie into a hymn today known as [“Let All Mortal Flesh Keep Silence,”](https://youtu.be/YQULLJUmPSM) typically sung to a French carol tune called Picardy.
+
+I very much recommend that you view this letter on our website—thank you for doing so!—so you can click the links and listen to these beautiful songs. May they accompany us through Advent and keep us all aware of the reason for the season!
+
+**Fr. Jordan**
+
+## Coming soon!
 ### December 20 – The “O” Antiphons
 ### December 27 – The History of Christmas
 
