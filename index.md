@@ -11,6 +11,16 @@ title: St. Thomas Aquinas Catholic Church | Home
 - [Resources](resources/index.html)
 
 ## News
+### Advent: Special Opportunities for Reconciliation
+In addition to the usual times for confessions given in each parish’s bulletin:
+- Monday, Dec 14, 7pm at All Saints, San Pierre*
+- **Tuesday, Dec 15, 7pm at St. Thomas Aquinas, Knox\***
+- Wednesday, Dec 16, 7pm at Sts. Cyril & Methodius, North Judson*
+- Thursday, Dec 17, 7pm at Holy Cross, Hamlet*
+- **Monday, Dec 21, 7pm at St. Thomas Aquinas, Knox**
+
+*Multiple priests present
+
 ### Altar & Rosary Society: Christmas Party and “Cookie Walk”
 The Altar & Rosary Society will be meeting December 7 at noon for their annual Christmas luncheon and brief meeting in Zollinger Hall. All ladies of the church are invited to attend, especially if you are interested in joining the Society. Members are asked to bring a gift for Bella Vita.
 
@@ -23,7 +33,7 @@ Sunday, December 13 after the 9:00am Mass – Come downstairs for fellowship and
 Wednesdays after the 5pm Mass  
 Zollinger Hall (church basement)
 
-On December 2 begin a four-part Advent journey through the kerygma—the story of our salvation—which will supplement Fr. Jordan’s Advent Sunday homilies.
+On December 2 begin a four-part Advent journey through the _kerygma_—the story of our salvation—which will supplement Fr. Jordan’s Advent Sunday homilies.
 
 ## Mass Schedule
 ### Sunday Masses
@@ -44,12 +54,14 @@ Please contact the parish office; for weddings, please contact us before schedul
 St. Thomas Aquinas Catholic Church  
 406 E Washington St.  
 Knox, IN 46534  
-(574) 772-4134  
+[(574) 772-4134](tel:+15747724134)  
 [parish@stthomasknox.org](mailto:parish@stthomasknox.org)  
 **Fr. Jordan Fetcko, Administrator**
 
 **St. Vincent de Paul Help Line**  
-(574) 806-0431
+[(574) 806-0431](tel:+15748060431)  
+**Sacramental Emergency**  
+[(574) 216-3112](tel:+15742163112)
 ## Parish Staff
 Administrator  
 Rev. Jordan C. Fetcko  
