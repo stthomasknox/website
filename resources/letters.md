@@ -9,7 +9,7 @@ Later on, German Christians in particular fostered the popularization of some no
 
 Lastly, a brief note on the well-known threefold character of Advent. Indeed, the season’s focus on Christ’s past coming in the flesh, His present coming in our hearts, and His future coming in glory as Savior and Judge is as old as Advent itself, though it was Pope St. Gregory the Great (6th c.) who most famously elaborated on this theme. (This pope is also credited with shortening Advent from a forty-day fast to encompassing only the four weeks before Christmas.) All of this has resulted in a period of the liturgical year which is a sort of “melting pot”—a mix of various traditions which nonetheless have always focused on preparing for the celebration of Christ’s coming.
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
 ### December 13 – Advent Music
 Each of us can name *many* Christmas-themed songs, but how many “Advent carols” can you recall? “O Come, O Come, Emmanuel” probably comes to mind pretty quickly, but other examples are probably harder to think of. However, there is a rich history of music for the Season of Advent—music that we can so easily gloss over if we jump straight to listening to WLIT’s all-Christmas format or a holiday playlist on Spotify. I’d like to give you a tour of some examples of my favorite Advent music—and in the online version of this letter I’ll include YouTube links so you can listen to them yourself!
@@ -22,7 +22,7 @@ I’d like to conclude with two of the most ancient Advent hymns which are still
 
 I very much recommend that you view this letter on our website—thank you for doing so!—so you can click the links and listen to these beautiful songs. May they accompany us through Advent and keep us all aware of the reason for the season!
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
 ## Coming soon!
 ### December 20 – The “O” Antiphons
@@ -43,7 +43,7 @@ My name is Fr. Jordan Fetcko, but you can call me Father Jordan; my last name is
 
 My assignments until now have been as an associate pastor: first at St. Casimir and All Saints in Hammond, then St. Thomas More in Munster, then what is now Mary Mother of Mercy in Michigan City. Now, as of July 1, I’m your administrator—and I couldn’t be more excited!
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
 ### July 19 – Introduction, Part 2: My “Vocation Story”
 A common question every priest hears goes along the lines of, “How did you know God was calling you to be a priest?” In seminary (“priest school”) we typically referred to the response to this question as our “vocation story”—so here’s mine.
@@ -54,7 +54,7 @@ At the time I had discovered and fostered a great love of learning and teaching,
 
 Although many seminarians discern that they are *not* called to the priesthood, for me each of my eight years of seminary only strengthened the sense that God was beckoning me to serve at his altar—and my eleven years as a priest so far have continued to affirm that I’m exactly where God wants me to be!
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
 ### July 26 – My Experience of Priestly Life & Ministry
 Although I may break from this pattern from time to time, I’m planning on devoting the bulletin articles of each month to a particular overarching theme, so this week I’ll wrap up my “personal introduction” theme by summarizing what the past eleven years of priesthood have been like for me.
@@ -65,7 +65,7 @@ However, all these things are so insignificant compared to the graces of the Sac
 
 All in all, my sense that God has truly called me to serve Him as a priest has only strengthened since I was ordained in 2015. I very much appreciate your prayers for me, for my brother priests and deacons, and for our bishop as we continue our ministry, so full of challenges but also blessings.
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
 ## August 2026 – The Order of Preachers
 ### August 2 – St. Dominic & His Order
@@ -77,7 +77,7 @@ Once, when on a journey, Dominic encountered firsthand the successes of a hereti
 
 This initially small band of like-minded men quickly grew, and in 1216 Dominic received official approval from Pope Innocent III to form the Order of Preachers. His example of humility, constant prayer, and joyful preaching were a great inspiration to his brothers until he died in 1221, at the age of fifty-one. (His immediate successor as Master of the Order, by the way, was Bl. Jordan of Saxony.) He was canonized only thirteen years later. St. Dominic, pray for us!
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
 ### August 9 – The Life & Charism of the Order of Preachers
 Last week I went over the life and holiness of St. Dominic, founder of the Order of Preachers—a religious order that claims St. Thomas Aquinas as its most celebrated member. Today I’d like to begin to summarize the life of the Dominican Order: not just what they *do* but who they *are* in relationship to God and the Church’s mission.
@@ -86,7 +86,7 @@ Every religious order claims one or more *charisms,* particular gifts of grace t
 
 In two weeks I’ll have more to say on Dominican life, but next week I need to outline the parts of the “Dominican Family,” including where I—and even some of you—fit into it!
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
 ### August 16 – The Dominican “First,” “Second,” and “Third Orders”
 If you look at the statue of St. Thomas Aquinas in our church (on the west side, next to the votive candles) you see him wearing the habit of the Dominican friars: a white tunic, scapular, and capuce beneath a black cappa. St. Thomas and other *friars*—a friar is a priest who is a member of a religious order that professes poverty—are members of the so-called “first order” of the Order of Preachers. (The traditional division of religious orders into “first,” “second,” and “third order” is mostly confusing and outdated nowadays, but the terms haven’t died out quite yet.) Dominican friars wear the white habit, live in community, and are engaged in many types of apostolic ministry, including teaching, itinerant preaching, leading retreats, and even pastoring parishes. It’s not uncommon for friars to earn multiple advanced degrees in philosophy, theology, and related fields.
@@ -95,7 +95,7 @@ However, even though the friars are traditionally called the “first order,” 
 
 Then there’s the “third order,” the most varied. If you’ve ever seen a woman in a white habit with a black veil, she was most likely a Dominican sister, who live together in community but who are also engaged in apostolic work “in the world”—typically teaching. (One of the most well-known of these communities in the United States is the one in Nashville.) The third order also includes the lay Dominicans, who live typical lives out in the world but who have been called to live the spirituality and charism of the Dominican Order in a particular way. The same holds true for the priests who join the Priestly Fraternities of St. Dominic, including myself: remaining a priest of the Diocese of Gary, I made profession as a Dominican “tertiary” in 2018. Last, but not least, the Dominican Family includes those who participate in particular apostolic ministries of the Order of Preachers: the Holy Name Society and the Rosary Confraternity, a.k.a. the Altar and Rosary Society, of which we have a chapter!
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
 ### August 23 – The Mottos of the Order of Preachers
 *Since August 8 was the feast of St. Dominic, founder of the religious order St. Thomas Aquinas is a member of, my letters this month have focused on the Order of Preachers.*
@@ -113,7 +113,7 @@ The phrasing of this motto comes from St. Thomas Aquinas himself, who wrote, “
 
 Next week we’ll conclude by talking about St. Thomas Aquinas in particular and his life as a Dominican friar.
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
 ### August 30 – St. Thomas Aquinas & the Order of Preachers
 St. Thomas Aquinas (c. 1225–1274) was born near Aquino in modern-day Italy (“Aquinas” is just a Latin version of *d’Aquino,* “from Aquino”), the son of Italian nobility and the youngest of nine. His education in Naples included exposure to the thought of figures who ultimately influenced his own: Aristotle (an ancient Greek), Averroes (an Andalusian Muslim), and Maimonides (a Jewish rabbi), and it was there that he was introduced to the Dominican Order, which he resolved to join. This, however, displeased his family, who went to great lengths to try and dissuade him—including holding him prisoner for a year. Eventually his mother relented and arranged his escape, and so Thomas went to Rome to meet the Master of the Order.
@@ -124,7 +124,7 @@ As previously noted, however, academic study is just one form of prayer to Domin
 
 This summary of his life and thought barely scratches the surface: his writings in particular (a sample of which can be found in English at [isidore.co/aquinas](https://isidore.co/aquinas/)) have educated and enriched Christians for centuries now, and even the Second Vatican Council continued to explicitly call for Catholic students to be instructed in Thomistic thought (cf. *Gravissimum educationis,* no. 11). I look forward to diving deeper into this beautiful mind with you in the future. St. Thomas Aquinas, patron of our parish, pray for us!
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
 ## September 2026 – Four Marks of a Vibrant Parish
 *The theme for September’s letters is the “Four Marks of a Vibrant Parish,” as outlined by our bishop in light of the Diocese of Gary’s pastoral planning process. I spent a recent Sunday doing a “mini retreat,” praying with and reflecting on these four marks and how they apply to our parish, and I wish to share the fruits of that reflection with you.*
@@ -136,7 +136,7 @@ The Diocese of Gary’s vision statement is simply, “Be disciples. Be missiona
 
 Therefore, as our diocesan vision plan notes, the fruits of a parish with a strong missionary impulse include: 1) a culture of invitation, encounter, and accompaniment; 2) evangelization structures that seek to reach people far from the Church; 3) outreach ministries that accompany families, the poor, and the unchurched; and 4) testimonies of conversion. I invite you to reflect on how you, personally, might be called to help produce such fruits in our parish. In my brief experience at St. Thomas Aquinas so far I’ve noted that this parish already bears some of these fruits in abundance: our St. Vincent de Paul Society certainly accompanies the poor in our community, and our new Greeters Ministry is already helping to form “a culture of invitation, encounter, and accompaniment.” However, I see outreach to people outside of the Church, whether they are non-Catholics or “fallen-away” Catholics, as an area where some serious discernment and new energy are needed. Please do not hesitate to let me know your own thoughts and feedback on this and any of my letters; after all, you are the “boots on the ground”!
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
 ### September 13 – Widespread Spiritual Maturity
 “By their fruits you will know them” (*Mt* 7:16a). Just like with individual Christians, the more spiritually lively a parish is, the more apparent and positive its effects will be. The second “mark” of a vibrant parish is a widespread spiritual maturity, and I hope you’ll take a moment to consider my thoughts on this and how it applies to the present and the future of St. Thomas Aquinas.
@@ -147,7 +147,7 @@ Along these very lines, the Diocese of Gary’s schema lists the fruits of a wid
 
 I continue to welcome any feedback, comments, questions, suggestions, and ideas you may have to offer me, especially regarding these four marks of a vibrant parish and how you see them (actually or potentially) at St. Thomas Aquinas. What I’ve learned so far about this community, I’ve learned from you!
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
 ### September 20 – Transformative Sunday Worship
 “By their fruits you will know them” (*Mt* 7:16a). So far we’ve covered two of the four fruits, or “marks,” of a vibrant parish: a strong missionary impulse and a widespread spiritual maturity. The third of these marks is “transformative Sunday worship”; why is this important, what does this look like in general, and how might this be realized more fully at St. Thomas Aquinas?
@@ -158,7 +158,7 @@ This last point is why the Diocese of Gary names the following as fruits of tran
 
 I hope my letters this month are inspiring you to ponder these same matters with me. If you have any desire to help out in a particular way—or even if you want to help but don’t know how you can!—please let me know, and perhaps I can help you find exactly how God is inviting you to build up this community. After all, this isn’t my parish—it’s yours! We’ll explore that reality more in next Sunday’s bulletin…
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
 ### September 27 – Well-developed Shared Leadership
 “By their fruits you will know them” (*Mt* 7:16a). If you judge St. Thomas Aquinas Parish by its fruits, would you consider this to be a vibrant parish? As we’ve seen throughout this month’s series, there are definitely many fruits here which should prompt an enthusiastic “Yes!” in response, but there are also areas where we have the opportunity to do a lot more tending to the plant, so to speak. Let’s wrap up by turning to the fourth “mark” of a vibrant parish, well-developed shared leadership.
@@ -169,7 +169,7 @@ What does the Diocese of Gary list as fruits of well-developed shared leadership
 
 As before, I welcome any feedback; part of well-developed shared leadership is that this sort of communication goes both ways!
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
 ## October 2026 – The Sanctification of Time
 *Time is a precious gift from God. Time not only gives us the opportunity to repent and to grow in knowledge and love of God—it also gives us a foretaste of eternity: the cycles of the hours, days, months, and seasons repeat and unfold without end, inviting us ever more deeply into their beauty. In this month’s letters I’d like to explain the Catholic traditions which can help us truly sanctify each moment of this our pilgrimage here on Earth.*
@@ -186,7 +186,7 @@ The history of the Divine Office would fill this bulletin, but for the sake of g
 
 Although the Second Vatican Council recommended the praying of at least part of the Divine Office to laypersons (not just to clergy and religious, who are obligated to pray it), this call has yet to be widely answered—mainly because most parishes have yet to heed the Council’s instruction to pray Lauds and/or Vespers on Sundays. In the months and years to come, trust that I will strive to remedy this!
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
 ### October 11 – The Days of the Week
 “Teach us to number our days, that we may gain wisdom of heart” (Ps 90 \[89]:12). As someone who has been fascinated by space, space travel, astronomy, and astrophysics since childhood, I’ve always loved the ancient association between the days of the week and the classical celestial bodies (Sunday = Sun, Monday = Moon, Tuesday = Mars, etc.); but did you know that Catholics do something similar?
@@ -202,7 +202,7 @@ Some of these associations (and the reasons for them) are well-known: Friday, fo
 
 Catholics might choose to sanctify each day of the week by recalling these traditional dedications in various ways, through fitting prayers (pre-written or off-the-cuff), works of mercy, or penances. Always keep in mind, however, that the Lord’s Day, Sunday, and its celebration of the Resurrection is and has always been the principal focus of the week! Each Sunday—and each Sunday Mass—is a sort of mini-Easter, a culmination of all the mysteries of our faith. Look back at the list of days above, and you won’t find a single person or event that isn’t mystically present in the Eucharist. I pray that all of us may give Sunday and the Sunday Eucharist the proper pride of place it deserves in our lives as Christians, so that the rest of our week, too, may be made holy.
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
 ### October 18 – The Months of the Year
 “The moon that marks the chan­ging times, gov­ern­ing the sea­sons, their last­ing sign, by which we know the feast days and fixed dates, this light-giver which wanes in its course: as its name says, each month it re­news it­self; how won­drous in this change!” (*Sir* 43:6–8). Like in Hebrew, our English word month comes from moon—although our modern months no longer follow the phases of the Moon. As with the days of the week, Catholics over the centuries have come to associate each month with a certain devotion, often drawn from a significant feast occurring in that month:
@@ -225,7 +225,7 @@ For example, many litanies exist in our tradition, many of which are dedicated t
 
 In the weeks, months, and years to come I hope to provide all sorts of resources to help individuals, families, and this parish as a whole to explore the rich devotional life of our Church—in which we find nothing more and nothing less than aids for our salvation!
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
 ### October 25 – Seasons and Holy-days
 “\[God] causes the changes of the times and seasons” (*Dn* 2:21). As the days get shorter, the nights lengthen, the air becomes chilly, and crops are harvested, human beings have customarily begun to think more about death. For 95 percent of the history of human civilization, our lives have revolved around agriculture: planting seeds in the spring, harvesting in the fall, and taking shelter from the deadly cold in the winter. Each autumn humans worked and prayed so that the harvest would be bountiful and they’d have enough food stored up to get them through the cold months. Would there be enough? Would everyone survive? These were very real questions every year.
@@ -239,7 +239,7 @@ This is why the cycle of the year is intimately connected with the mysteries of 
 
 (The rest of the liturgical year is nowadays known as **Ordinary Time,** not because those weeks are plain or unremarkable but simply because they are ordered/numbered.) Thus is our entire year sanctified, in one great festival of praise for all God has done for us.
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
 ## November 2026 – The Theology of Death
 
@@ -252,7 +252,7 @@ Catholic tradition gives us a spiritually healthy outlet for this impulse on Nov
 
 Another common custom on All Souls Day or the following days is to prayerfully visit a cemetery. We will do so after the morning Mass on November 2, praying at Crown Hill Cemetery, and printouts are available for anyone who would like to do their own “prayer service” this month.
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
 ### November 8 – Christian Funeral Q&A
 _Note: A more comprehensive version of this letter can be found [here](/resources/funeralqa.html)._  
@@ -265,7 +265,7 @@ A: Everything unique to the funeral Mass serves three purposes: 1) to give a rem
 **Q: I understand that the Church used to forbid cremation but allows it now. Is this true?**  
 A: Yes, although the reality is more complicated than that. Cremation was practiced among some of the first Christians, but it quickly became frowned upon, as Roman persecutors began burning the bodies of the Christians they killed, thinking this could somehow kill their souls and prevent entrance into heaven. Around the time of the Second Vatican Council cremation was permitted once more, but note how this is expressed in the modern Code of Canon Law: “The Church earnestly recommends that the pious custom of burying the bodies of the deceased be observed; nevertheless, the Church does not prohibit cremation unless it was chosen for reasons contrary to Christian doctrine” (c. 1176, §3). These erroneous beliefs might include “considering death as the definitive annihilation of the person, or the moment of fusion with Mother Nature or the universe, or as a stage in the cycle of regeneration, or as the definitive liberation from the ‘prison’ of the body” (Instruction *Ad resurgendum cum Christo,* no. 3). Burial of an intact body more clearly expresses our belief in the resurrection of the body at the end of time—though, to be clear, it is not our earthly body that will be resurrected, and therefore cremation will not prevent this from occurring. Whether the body is cremated or not, internment in a cemetery or other dedicated, sacred place is necessary, respecting the integrity of the body and encouraging all the faithful still living to pray for our deceased loved ones and for all the dead.
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
 ### November 15 – Purgatory Explained
 > “Judas \[Maccabeus] and his companions went to gather up the bodies of the fallen and bury them with their kindred in their ancestral tombs. But under the tunic of each of the dead they found amulets sacred to the idols of Jamnia, which the law forbids the Jews to wear.… Turning to supplication, they prayed that the sinful deed might be fully blotted out.… He then took up a collection among all his soldiers, amounting to two thousand silver drachmas, which he sent to Jerusalem to provide for an expiatory sacrifice. In doing this he acted in a very excellent and noble way, inasmuch as he had the resurrection in mind; for if he were not expecting the fallen to rise again, it would have been superfluous and foolish to pray for the dead. But if he did this with a view to the splendid reward that awaits those who had gone to rest in godliness, it was a holy and pious thought. Thus he made atonement for the dead that they might be absolved from their sin.” (*2 Mc* 12:38–40ab, 42a, 43–46)
@@ -276,7 +276,7 @@ In light of this, God provides in abundance—both during this life and after. S
 
 The Catechism reads: “All who die in God’s grace and friendship, but still imperfectly purified, are indeed assured of their eternal salvation; but after death they undergo purification, so as to achieve the holiness necessary to enter the joy of heaven” (no. 1030). Many analogies have been proposed to help explain the necessity of Purgatory before Heaven, such as a filthy person allowing someone to clean him before entering into a banquet, or someone in a pitch black room needing the light to be gradually unveiled rather than illuminated all at once. To be clear: contrary to what some people think, Purgatory is not a “testing ground”—every single soul there is destined for Heaven. Christians, therefore, have always prayed for the dead (see my November 1 letter), that God’s sanctifying grace may be poured out upon them.
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
 ### November 22 – The Four Last Things and the *Dies iræ*
 Death, Judgment, Heaven, and Hell: these are traditionally known as the “four last things,” and the modern Liturgy of the Hours invites the faithful to contemplate these things during the final week of the liturgical year with [the sequence *Dies iræ* (“Day of wrath”)](https://youtu.be/0LUSgVbAnG0), given as an optional hymn for the Office of Readings, Lauds, and Vespers during the weekdays of the Thirty-Fourth Week in Ordinary Time. Dating from the 13th century (if not earlier), the *Dies iræ* used to form part of Requiem Masses (Masses for the Dead), including All Souls Day, but it was removed from the Roman Missal after Vatican II because…to be frank, it’s a gloomy chant! You definitely know the opening melodic phrase of the *Dies iræ*—it’s been used in film soundtracks galore[^1] as a musical shorthand for danger, death, and doom—and the lyrics largely match this mood. However, if read (and prayed) with an open mind I think it can provide a lot of insight into the four last things, pulling back the curtain and making this anxiety-inducing topic less frightening to us mortals.
@@ -287,7 +287,7 @@ Indeed, several verses of the *Dies iræ* express great trust in the Lord and ho
 
 The *Dies iræ* makes it clear what the alternative is: Hell. *“Though my prayers are all unworthy, in your goodness show me kindness, lest I burn in fire eternal.”* Note the dichotomy here: *either* God’s kindness *or* “fire eternal.” Without God’s grace at work in us, we are damned. Since Hell is, simply speaking, the state of eternal separation from God, this is a tautology: of course, without God we are without God! How, then, do we attain Heaven? Only by accepting and receiving God’s help, which is constantly offered to us in this life. Let me summarize this bluntly: God does not choose Hell for us—we do. Every damned soul had his or her chance to accept God and freely rejected that option. Therefore, may our humble prayer to God be as the final verse of the *Dies iræ*: *“God of grandeur and of glory, Trinity in loving splendor, number us among the blessed. Amen.”*
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
 [^1]: See, for example, when Luke Skywalker discovers the cruel fate of his aunt and uncle in *Star Wars* (1977), the motif for the (initially) threatening Old Man Marley in *Home Alone* (1990), and the heart-wrenching stampede scene from *The Lion King* (1994)
 
@@ -298,5 +298,5 @@ As we enter now into a new liturgical year and the Season of Advent, our awarene
 
 We live in a world which values ephemeral, earthly goods—money, pleasure, experiences, and the like—and so our worldly inclinations shy away from acknowledging our mortality. However, a Christian should keep death in mind: *Memento mori!* “Remember that you will die!” This attitude, though it may start as a fearful motivator to “repent and believe in the Gospel,” shouldn’t remain as such; as we grow in love of Christ we learn to say and believe, as St. Paul did, “To me life is Christ, and death is gain” (*Phil* 1:21). Our looming mortality stops being a matter of “I have to get clean and stay clean from sin so I don’t end up in Hell” and becomes “I want to be as prepared as possible to see God face-to-face and embrace Him as my Father and friend.” Or, to put it poetically and prayerfully, as in the Byzantine tradition’s “*Kontakion* of the Departed”: *“We are inflamed with ecstasy if we but hear there is light eternal there: that there is a fountain of our life and everlasting delight. There is Paradise, where every soul of the Righteous rejoices. Let us all also enter into Christ, that we all may cry out: Alleluia!”*
 
-**Fr. Jordan**
+![](/images/frjordan.png)
 
