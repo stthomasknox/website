@@ -33,7 +33,11 @@ Sunday, December 13 after the 9:00am Mass – Come downstairs for fellowship and
 Wednesdays after the 5pm Mass  
 Zollinger Hall (church basement)
 
-On December 2 begin a four-part Advent journey through the _kerygma_—the story of our salvation—which will supplement Fr. Jordan’s Advent Sunday homilies.
+A four-part journey through salvation history continues at _Fides,_ supplementing Fr. Jordan’s Advent Sunday homilies:
+- December 16 – “Rescued”
+- December 23 – “Response”
+
+(_Fides_ will not meet on December 30.)
 
 ## Mass Schedule
 ### Sunday Masses
