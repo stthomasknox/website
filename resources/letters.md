@@ -24,8 +24,23 @@ I very much recommend that you view this letter on our website—thank you for d
 
 ![](/images/frjordan.png)
 
-## Coming soon!
 ### December 20 – The “O” Antiphons
+One of my favorite parts of Advent is the week leading up to Christmas Eve and Day. Even though December 25 may fall on any day of the week—meaning the Fourth Week of Advent may be truly a full week or only a single day long!—the Church’s liturgical tradition provides for a full seven days of lead-up to that joyous day. December 17 through 23 inclusive are framed by particular readings, prayers, and antiphons at Mass and the Liturgy of the Hours, most famously the “O” antiphons, featured in adaptation in the chant *Veni, veni, Emmanuel* (“O Come, O Come, Emmanuel”). The original antiphons, however, are used as the antiphon for the *Magnificat* (“My soul proclaims the greatness of the Lord…”) at Vespers each day. (This, by the way, is why there is no “O” antiphon for December 24: the evening of that day is the beginning of Christmas!)
+
+Since the full antiphons are often a bit longer than their *Veni, veni, Emmanuel* versions, so I’ve reproduced them all below:
+- *Dec 17* – **O Wisdom,** coming forth from the mouth of the Most High, reaching from one end to the other, mightily and sweetly ordering all things: Come and teach us the way of prudence.
+- *Dec 18* – **O Lord** and leader of the House of Israel, who appeared to Moses in the fire of the burning bush and gave him the law on Sinai: Come and redeem us with outstretched arm.
+- *Dec 19* – **O Root of Jesse,** standing as a sign among the peoples; before you kings will shut their mouths, to you the nations will make their prayer: Come and deliver us, and delay no longer.
+- *Dec 20* – **O Key of David** and scepter of the House of Israel; you open and no one can shut; you shut and no one can open: Come and lead the prisoners from the prison house, those who dwell in darkness and the shadow of death.
+- *Dec 21* – **O Radiant Dawn,** splendor of light eternal and sun of righteousness: Come and enlighten those who dwell in darkness and the shadow of death.
+- *Dec 22* – **O King of the Nations,** and their desire, the cornerstone making both one: Come and save the human race, which you fashioned from clay.
+- *Dec 23* – **O Emmanuel,** our king and our lawgiver, the hope of the nations and their Savior: Come and save us, O Lord our God.
+
+As you may have already heard, I typically try to preach on each “O” antiphon on its respective day at weekday Mass, and indeed, if I tried to write a reflection for all of these it would probably fill every page of multiple bulletins! Therefore I encourage you to read—perhaps even aloud—and reflect on these antiphons for yourself. Additionally, if you’d like to see how these antiphons appear in the Liturgy of the Hours and in the *Lectionary for Mass* (as the Alleluia antiphon) as well as the very many Scripture passages they draw from, an [excellent web page](https://catholic-resources.org/Lectionary/Advent-O-Antiphons.htm) can be found at Catholic-Resources.org for this. As the great Feast of the Incarnation draws near, let us cry out all the more fervently: Come, Emmanuel! Come and save us!
+
+![](/images/frjordan.png)
+
+## Coming soon!
 ### December 27 – The History of Christmas
 
 # Past Months
