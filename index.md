@@ -21,13 +21,11 @@ In addition to the usual times for confessions given in each parish’s bulletin
 
 *Multiple priests present
 
-### Altar & Rosary Society: Christmas Party and “Cookie Walk”
-The Altar & Rosary Society will be meeting December 7 at noon for their annual Christmas luncheon and brief meeting in Zollinger Hall. All ladies of the church are invited to attend, especially if you are interested in joining the Society. Members are asked to bring a gift for Bella Vita.
-
-Also, our annual Cookie Walk and mini bazaar will be December 12 from 10:00am to 2:00pm. All ladies are asked to bake at least 4 dozen cookies and bring them to Zollinger Hall before 9:00am on that day. Please call Cathy Raab if you have any questions.
-
-### Special Meet & Greet: “Cookies around the World”
-Sunday, December 13 after the 9:00am Mass – Come downstairs for fellowship and enjoy Christmas cookies, treats, and snacks from all over the world. If you are able to bring treats from your ethnic heritage, let Jacalynn Ciboch or Ana Perez know!
+### Christmas Mass Schedule
+**Vigil Mass (Christmas Eve)** – Thursday, December 24 at 5:00pm  
+_Children’s Christmas play begins at 4:15 PM, followed by caroling_  
+**Mass during the Night** – Thursday, December 24 at 10:00pm  
+**Mass during the Day** – Friday, December 25 at 9:00am
 
 ### _Fides_: Adult Faith Formation
 Wednesdays after the 5pm Mass  
