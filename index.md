@@ -11,31 +11,19 @@ title: St. Thomas Aquinas Catholic Church | Home
 - [Resources](resources/index.html)
 
 ## News
-### Advent: Special Opportunities for Reconciliation
-In addition to the usual times for confessions given in each parish’s bulletin:
-- Monday, Dec 14, 7pm at All Saints, San Pierre*
-- **Tuesday, Dec 15, 7pm at St. Thomas Aquinas, Knox\***
-- Wednesday, Dec 16, 7pm at Sts. Cyril & Methodius, North Judson*
-- Thursday, Dec 17, 7pm at Holy Cross, Hamlet*
-- **Monday, Dec 21, 7pm at St. Thomas Aquinas, Knox**
-
-*Multiple priests present
-
-### Christmas Mass Schedule
-**Vigil Mass (Christmas Eve)** – Thursday, December 24 at 5:00pm  
-_Children’s Christmas play begins at 4:15 PM, followed by caroling_  
-**Mass during the Night** – Thursday, December 24 at 10:00pm  
-**Mass during the Day** – Friday, December 25 at 9:00am
+### Friday, January 1: Solemnity of Mary, Mother of God
+This feastday is a [Holyday of Obligation](https://www.usccb.org/beliefs-and-teachings/what-we-believe/canon-law/complementary-norms/canon-1246); Mass will be offered at 9 AM and 5 PM on this day. (There will be no First Friday Adoration this month.)
 
 ### _Fides_: Adult Faith Formation
 Wednesdays after the 5pm Mass  
 Zollinger Hall (church basement)
 
-A four-part journey through salvation history continues at _Fides,_ supplementing Fr. Jordan’s Advent Sunday homilies:
-- December 16 – “Rescued”
-- December 23 – “Response”
-
-(_Fides_ will not meet on December 30.)
+Upcoming topics
+- _December 30 – no class_
+- January 6 – The Revelation of Prayer
+- January 13 – Forms of Prayer
+- January 20 – Expressions of Prayer & _Lectio Divina_
+- January 27 – The Battle of Prayer
 
 ## Mass Schedule
 ### Sunday Masses
